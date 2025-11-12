@@ -31,6 +31,7 @@ public class DrawField {
             }
         }
         DrawToFile();
+
     }
 
     public void DrawPlayerChangedField(int[] coordinate){
