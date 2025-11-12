@@ -12,6 +12,7 @@ public class Game {
 
     public State getState(){ return state; }
 
+
     public String Process(int PlayerID, String command){
         Field playField = PlayerID == 1 ? fieldFirstPlayer : fieldSecondPlayer;
 
